@@ -1,0 +1,1802 @@
+[
+  {
+    "file": "research_inactive/archer.png",
+    "selector": ".research_icon.research40x40.archer.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 0,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/archer.png",
+    "selector": ".research_icon.research40x40.archer",
+    "source": "research_40x40_2.99.png",
+    "x": 40,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/architecture.png",
+    "selector": ".research_icon.research40x40.architecture.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 80,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/architecture.png",
+    "selector": ".research_icon.research40x40.architecture",
+    "source": "research_40x40_2.99.png",
+    "x": 120,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/attack_ship.png",
+    "selector": ".research_icon.research40x40.attack_ship.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 160,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/attack_ship.png",
+    "selector": ".research_icon.research40x40.attack_ship",
+    "source": "research_40x40_2.99.png",
+    "x": 200,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/berth.png",
+    "selector": ".research_icon.research40x40.berth.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 240,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/berth.png",
+    "selector": ".research_icon.research40x40.berth",
+    "source": "research_40x40_2.99.png",
+    "x": 280,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/big_transporter.png",
+    "selector": ".research_icon.research40x40.big_transporter.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 320,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/big_transporter.png",
+    "selector": ".research_icon.research40x40.big_transporter",
+    "source": "research_40x40_2.99.png",
+    "x": 360,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/bireme.png",
+    "selector": ".research_icon.research40x40.bireme.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 400,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/bireme.png",
+    "selector": ".research_icon.research40x40.bireme",
+    "source": "research_40x40_2.99.png",
+    "x": 440,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/booty.png",
+    "selector": ".research_icon.research40x40.booty.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 480,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/booty.png",
+    "selector": ".research_icon.research40x40.booty",
+    "source": "research_40x40_2.99.png",
+    "x": 520,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/booty_bpv.png",
+    "selector": ".research_icon.research40x40.booty_bpv.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 560,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/booty_bpv.png",
+    "selector": ".research_icon.research40x40.booty_bpv",
+    "source": "research_40x40_2.99.png",
+    "x": 600,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/breach.png",
+    "selector": ".research_icon.research40x40.breach.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 640,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/breach.png",
+    "selector": ".research_icon.research40x40.breach",
+    "source": "research_40x40_2.99.png",
+    "x": 680,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/building_crane.png",
+    "selector": ".research_icon.research40x40.building_crane.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 720,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/building_crane.png",
+    "selector": ".research_icon.research40x40.building_crane",
+    "source": "research_40x40_2.99.png",
+    "x": 760,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/cartography.png",
+    "selector": ".research_icon.research40x40.cartography.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 800,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/cartography.png",
+    "selector": ".research_icon.research40x40.cartography",
+    "source": "research_40x40_2.99.png",
+    "x": 840,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/catapult.png",
+    "selector": ".research_icon.research40x40.catapult.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 880,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/catapult.png",
+    "selector": ".research_icon.research40x40.catapult",
+    "source": "research_40x40_2.99.png",
+    "x": 920,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/catapult_speed.png",
+    "selector": ".research_icon.research40x40.catapult_speed.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 960,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/catapult_speed.png",
+    "selector": ".research_icon.research40x40.catapult_speed",
+    "source": "research_40x40_2.99.png",
+    "x": 1000,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/chariot.png",
+    "selector": ".research_icon.research40x40.chariot.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 1040,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/chariot.png",
+    "selector": ".research_icon.research40x40.chariot",
+    "source": "research_40x40_2.99.png",
+    "x": 1080,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/coinage.png",
+    "selector": ".research_icon.research40x40.coinage.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 1120,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/coinage.png",
+    "selector": ".research_icon.research40x40.coinage",
+    "source": "research_40x40_2.99.png",
+    "x": 1160,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/colonize_ship.png",
+    "selector": ".research_icon.research40x40.colonize_ship.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 1200,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/colonize_ship.png",
+    "selector": ".research_icon.research40x40.colonize_ship",
+    "source": "research_40x40_2.99.png",
+    "x": 1240,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/combat_experience.png",
+    "selector": ".research_icon.research40x40.combat_experience.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 1280,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/combat_experience.png",
+    "selector": ".research_icon.research40x40.combat_experience",
+    "source": "research_40x40_2.99.png",
+    "x": 1320,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/conscription.png",
+    "selector": ".research_icon.research40x40.conscription.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 1360,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/conscription.png",
+    "selector": ".research_icon.research40x40.conscription",
+    "source": "research_40x40_2.99.png",
+    "x": 1400,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/cryptography.png",
+    "selector": ".research_icon.research40x40.cryptography.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 1440,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/cryptography.png",
+    "selector": ".research_icon.research40x40.cryptography",
+    "source": "research_40x40_2.99.png",
+    "x": 1480,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/defense_attack.png",
+    "selector": ".research_icon.research40x40.defense_attack.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 1520,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/defense_attack.png",
+    "selector": ".research_icon.research40x40.defense_attack",
+    "source": "research_40x40_2.99.png",
+    "x": 1560,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/democracy.png",
+    "selector": ".research_icon.research40x40.democracy.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 1600,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/democracy.png",
+    "selector": ".research_icon.research40x40.democracy",
+    "source": "research_40x40_2.99.png",
+    "x": 1640,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/demolition_ship.png",
+    "selector": ".research_icon.research40x40.demolition_ship.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 1680,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/demolition_ship.png",
+    "selector": ".research_icon.research40x40.demolition_ship",
+    "source": "research_40x40_2.99.png",
+    "x": 1720,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/diplomacy.png",
+    "selector": ".research_icon.research40x40.diplomacy.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 1760,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/diplomacy.png",
+    "selector": ".research_icon.research40x40.diplomacy",
+    "source": "research_40x40_2.99.png",
+    "x": 1800,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/divine_selection.png",
+    "selector": ".research_icon.research40x40.divine_selection.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 1840,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/divine_selection.png",
+    "selector": ".research_icon.research40x40.divine_selection",
+    "source": "research_40x40_2.99.png",
+    "x": 1880,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/espionage.png",
+    "selector": ".research_icon.research40x40.espionage.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 1920,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/espionage.png",
+    "selector": ".research_icon.research40x40.espionage",
+    "source": "research_40x40_2.99.png",
+    "x": 1960,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/godsent.png",
+    "selector": ".research_icon.research40x40.godsent.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 2000,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/godsent.png",
+    "selector": ".research_icon.research40x40.godsent",
+    "source": "research_40x40_2.99.png",
+    "x": 2040,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/hoplite.png",
+    "selector": ".research_icon.research40x40.hoplite.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 2080,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/hoplite.png",
+    "selector": ".research_icon.research40x40.hoplite",
+    "source": "research_40x40_2.99.png",
+    "x": 2120,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/instructor.png",
+    "selector": ".research_icon.research40x40.instructor.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 2160,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/instructor.png",
+    "selector": ".research_icon.research40x40.instructor",
+    "source": "research_40x40_2.99.png",
+    "x": 2200,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/mathematics.png",
+    "selector": ".research_icon.research40x40.mathematics.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 2240,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/mathematics.png",
+    "selector": ".research_icon.research40x40.mathematics",
+    "source": "research_40x40_2.99.png",
+    "x": 2280,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/meteorology.png",
+    "selector": ".research_icon.research40x40.meteorology.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 2320,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/meteorology.png",
+    "selector": ".research_icon.research40x40.meteorology",
+    "source": "research_40x40_2.99.png",
+    "x": 2360,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/phalanx.png",
+    "selector": ".research_icon.research40x40.phalanx.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 2400,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/phalanx.png",
+    "selector": ".research_icon.research40x40.phalanx",
+    "source": "research_40x40_2.99.png",
+    "x": 2440,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/pillage.png",
+    "selector": ".research_icon.research40x40.pillage.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 2480,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/pillage.png",
+    "selector": ".research_icon.research40x40.pillage",
+    "source": "research_40x40_2.99.png",
+    "x": 2520,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/plow.png",
+    "selector": ".research_icon.research40x40.plow.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 2560,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/plow.png",
+    "selector": ".research_icon.research40x40.plow",
+    "source": "research_40x40_2.99.png",
+    "x": 2600,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/pottery.png",
+    "selector": ".research_icon.research40x40.pottery.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 2640,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/pottery.png",
+    "selector": ".research_icon.research40x40.pottery",
+    "source": "research_40x40_2.99.png",
+    "x": 2680,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/ram.png",
+    "selector": ".research_icon.research40x40.ram.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 2720,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/ram.png",
+    "selector": ".research_icon.research40x40.ram",
+    "source": "research_40x40_2.99.png",
+    "x": 2760,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/rider.png",
+    "selector": ".research_icon.research40x40.rider.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 2800,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/rider.png",
+    "selector": ".research_icon.research40x40.rider",
+    "source": "research_40x40_2.99.png",
+    "x": 2840,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/set_sail.png",
+    "selector": ".research_icon.research40x40.set_sail.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 2880,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/set_sail.png",
+    "selector": ".research_icon.research40x40.set_sail",
+    "source": "research_40x40_2.99.png",
+    "x": 2920,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/shipwright.png",
+    "selector": ".research_icon.research40x40.shipwright.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 2960,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/shipwright.png",
+    "selector": ".research_icon.research40x40.shipwright",
+    "source": "research_40x40_2.99.png",
+    "x": 3000,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/siege_breaker.png",
+    "selector": ".research_icon.research40x40.siege_breaker.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 3040,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/siege_breaker.png",
+    "selector": ".research_icon.research40x40.siege_breaker",
+    "source": "research_40x40_2.99.png",
+    "x": 3080,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/slinger.png",
+    "selector": ".research_icon.research40x40.slinger.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 3120,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/slinger.png",
+    "selector": ".research_icon.research40x40.slinger",
+    "source": "research_40x40_2.99.png",
+    "x": 3160,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/small_transporter.png",
+    "selector": ".research_icon.research40x40.small_transporter.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 3200,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/small_transporter.png",
+    "selector": ".research_icon.research40x40.small_transporter",
+    "source": "research_40x40_2.99.png",
+    "x": 3240,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/stone_storm.png",
+    "selector": ".research_icon.research40x40.stone_storm.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 3280,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/stone_storm.png",
+    "selector": ".research_icon.research40x40.stone_storm",
+    "source": "research_40x40_2.99.png",
+    "x": 3320,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/strong_wine.png",
+    "selector": ".research_icon.research40x40.strong_wine.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 3360,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/strong_wine.png",
+    "selector": ".research_icon.research40x40.strong_wine",
+    "source": "research_40x40_2.99.png",
+    "x": 3400,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/sword.png",
+    "selector": ".research_icon.research40x40.sword.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 3440,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/sword.png",
+    "selector": ".research_icon.research40x40.sword",
+    "source": "research_40x40_2.99.png",
+    "x": 3480,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/take_over.png",
+    "selector": ".research_icon.research40x40.take_over.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 3520,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/take_over.png",
+    "selector": ".research_icon.research40x40.take_over",
+    "source": "research_40x40_2.99.png",
+    "x": 3560,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/take_over_old.png",
+    "selector": ".research_icon.research40x40.take_over_old.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 3600,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/take_over_old.png",
+    "selector": ".research_icon.research40x40.take_over_old",
+    "source": "research_40x40_2.99.png",
+    "x": 3640,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/temple_looting.png",
+    "selector": ".research_icon.research40x40.temple_looting.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 3680,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/temple_looting.png",
+    "selector": ".research_icon.research40x40.temple_looting",
+    "source": "research_40x40_2.99.png",
+    "x": 3720,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/town_guard.png",
+    "selector": ".research_icon.research40x40.town_guard.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 3760,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/town_guard.png",
+    "selector": ".research_icon.research40x40.town_guard",
+    "source": "research_40x40_2.99.png",
+    "x": 3800,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/trireme.png",
+    "selector": ".research_icon.research40x40.trireme.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 3840,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/trireme.png",
+    "selector": ".research_icon.research40x40.trireme",
+    "source": "research_40x40_2.99.png",
+    "x": 3880,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research_inactive/units_claim.png",
+    "selector": ".research_icon.research40x40.units_claim.inactive",
+    "source": "research_40x40_2.99.png",
+    "x": 3920,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research/units_claim.png",
+    "selector": ".research_icon.research40x40.units_claim",
+    "source": "research_40x40_2.99.png",
+    "x": 3960,
+    "y": 0,
+    "width": 40,
+    "height": 40
+  },
+  {
+    "file": "research50_inactive/archer.png",
+    "selector": ".research_icon.research.archer.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 0,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/archer.png",
+    "selector": ".research_icon.research.archer",
+    "source": "research_50x50_2.99.png",
+    "x": 50,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/architecture.png",
+    "selector": ".research_icon.research.architecture.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 100,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/architecture.png",
+    "selector": ".research_icon.research.architecture",
+    "source": "research_50x50_2.99.png",
+    "x": 150,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/attack_ship.png",
+    "selector": ".research_icon.research.attack_ship.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 200,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/attack_ship.png",
+    "selector": ".research_icon.research.attack_ship",
+    "source": "research_50x50_2.99.png",
+    "x": 250,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/berth.png",
+    "selector": ".research_icon.research.berth.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 300,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/berth.png",
+    "selector": ".research_icon.research.berth",
+    "source": "research_50x50_2.99.png",
+    "x": 350,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/big_transporter.png",
+    "selector": ".research_icon.research.big_transporter.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 400,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/big_transporter.png",
+    "selector": ".research_icon.research.big_transporter",
+    "source": "research_50x50_2.99.png",
+    "x": 450,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/bireme.png",
+    "selector": ".research_icon.research.bireme.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 500,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/bireme.png",
+    "selector": ".research_icon.research.bireme",
+    "source": "research_50x50_2.99.png",
+    "x": 550,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/booty.png",
+    "selector": ".research_icon.research.booty.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 600,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/booty.png",
+    "selector": ".research_icon.research.booty",
+    "source": "research_50x50_2.99.png",
+    "x": 650,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/booty_bpv.png",
+    "selector": ".research_icon.research.booty_bpv.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 700,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/booty_bpv.png",
+    "selector": ".research_icon.research.booty_bpv",
+    "source": "research_50x50_2.99.png",
+    "x": 750,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/breach.png",
+    "selector": ".research_icon.research.breach.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 800,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/breach.png",
+    "selector": ".research_icon.research.breach",
+    "source": "research_50x50_2.99.png",
+    "x": 850,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/building_crane.png",
+    "selector": ".research_icon.research.building_crane.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 900,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/building_crane.png",
+    "selector": ".research_icon.research.building_crane",
+    "source": "research_50x50_2.99.png",
+    "x": 950,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/cartography.png",
+    "selector": ".research_icon.research.cartography.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 1000,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/cartography.png",
+    "selector": ".research_icon.research.cartography",
+    "source": "research_50x50_2.99.png",
+    "x": 1050,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/catapult.png",
+    "selector": ".research_icon.research.catapult.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 1100,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/catapult.png",
+    "selector": ".research_icon.research.catapult",
+    "source": "research_50x50_2.99.png",
+    "x": 1150,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/catapult_speed.png",
+    "selector": ".research_icon.research.catapult_speed.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 1200,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/catapult_speed.png",
+    "selector": ".research_icon.research.catapult_speed",
+    "source": "research_50x50_2.99.png",
+    "x": 1250,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/chariot.png",
+    "selector": ".research_icon.research.chariot.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 1300,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/chariot.png",
+    "selector": ".research_icon.research.chariot",
+    "source": "research_50x50_2.99.png",
+    "x": 1350,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/coinage.png",
+    "selector": ".research_icon.research.coinage.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 1400,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/coinage.png",
+    "selector": ".research_icon.research.coinage",
+    "source": "research_50x50_2.99.png",
+    "x": 1450,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/colonize_ship.png",
+    "selector": ".research_icon.research.colonize_ship.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 1500,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/colonize_ship.png",
+    "selector": ".research_icon.research.colonize_ship",
+    "source": "research_50x50_2.99.png",
+    "x": 1550,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/combat_experience.png",
+    "selector": ".research_icon.research.combat_experience.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 1600,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/combat_experience.png",
+    "selector": ".research_icon.research.combat_experience",
+    "source": "research_50x50_2.99.png",
+    "x": 1650,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/conscription.png",
+    "selector": ".research_icon.research.conscription.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 1700,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/conscription.png",
+    "selector": ".research_icon.research.conscription",
+    "source": "research_50x50_2.99.png",
+    "x": 1750,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/cryptography.png",
+    "selector": ".research_icon.research.cryptography.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 1800,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/cryptography.png",
+    "selector": ".research_icon.research.cryptography",
+    "source": "research_50x50_2.99.png",
+    "x": 1850,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/defense_attack.png",
+    "selector": ".research_icon.research.defense_attack.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 1900,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/defense_attack.png",
+    "selector": ".research_icon.research.defense_attack",
+    "source": "research_50x50_2.99.png",
+    "x": 1950,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/democracy.png",
+    "selector": ".research_icon.research.democracy.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 2000,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/democracy.png",
+    "selector": ".research_icon.research.democracy",
+    "source": "research_50x50_2.99.png",
+    "x": 2050,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/demolition_ship.png",
+    "selector": ".research_icon.research.demolition_ship.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 2100,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/demolition_ship.png",
+    "selector": ".research_icon.research.demolition_ship",
+    "source": "research_50x50_2.99.png",
+    "x": 2150,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/diplomacy.png",
+    "selector": ".research_icon.research.diplomacy.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 2200,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/diplomacy.png",
+    "selector": ".research_icon.research.diplomacy",
+    "source": "research_50x50_2.99.png",
+    "x": 2250,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/divine_selection.png",
+    "selector": ".research_icon.research.divine_selection.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 2300,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/divine_selection.png",
+    "selector": ".research_icon.research.divine_selection",
+    "source": "research_50x50_2.99.png",
+    "x": 2350,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/espionage.png",
+    "selector": ".research_icon.research.espionage.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 2400,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/espionage.png",
+    "selector": ".research_icon.research.espionage",
+    "source": "research_50x50_2.99.png",
+    "x": 2450,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/godsent.png",
+    "selector": ".research_icon.research.godsent.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 2500,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/godsent.png",
+    "selector": ".research_icon.research.godsent",
+    "source": "research_50x50_2.99.png",
+    "x": 2550,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/hoplite.png",
+    "selector": ".research_icon.research.hoplite.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 2600,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/hoplite.png",
+    "selector": ".research_icon.research.hoplite",
+    "source": "research_50x50_2.99.png",
+    "x": 2650,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/instructor.png",
+    "selector": ".research_icon.research.instructor.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 2700,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/instructor.png",
+    "selector": ".research_icon.research.instructor",
+    "source": "research_50x50_2.99.png",
+    "x": 2750,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/mathematics.png",
+    "selector": ".research_icon.research.mathematics.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 2800,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/mathematics.png",
+    "selector": ".research_icon.research.mathematics",
+    "source": "research_50x50_2.99.png",
+    "x": 2850,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/meteorology.png",
+    "selector": ".research_icon.research.meteorology.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 2900,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/meteorology.png",
+    "selector": ".research_icon.research.meteorology",
+    "source": "research_50x50_2.99.png",
+    "x": 2950,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/phalanx.png",
+    "selector": ".research_icon.research.phalanx.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 3000,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/phalanx.png",
+    "selector": ".research_icon.research.phalanx",
+    "source": "research_50x50_2.99.png",
+    "x": 3050,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/pillage.png",
+    "selector": ".research_icon.research.pillage.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 3100,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/pillage.png",
+    "selector": ".research_icon.research.pillage",
+    "source": "research_50x50_2.99.png",
+    "x": 3150,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/plow.png",
+    "selector": ".research_icon.research.plow.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 3200,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/plow.png",
+    "selector": ".research_icon.research.plow",
+    "source": "research_50x50_2.99.png",
+    "x": 3250,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/pottery.png",
+    "selector": ".research_icon.research.pottery.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 3300,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/pottery.png",
+    "selector": ".research_icon.research.pottery",
+    "source": "research_50x50_2.99.png",
+    "x": 3350,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/ram.png",
+    "selector": ".research_icon.research.ram.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 3400,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/ram.png",
+    "selector": ".research_icon.research.ram",
+    "source": "research_50x50_2.99.png",
+    "x": 3450,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/rider.png",
+    "selector": ".research_icon.research.rider.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 3500,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/rider.png",
+    "selector": ".research_icon.research.rider",
+    "source": "research_50x50_2.99.png",
+    "x": 3550,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/set_sail.png",
+    "selector": ".research_icon.research.set_sail.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 3600,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/set_sail.png",
+    "selector": ".research_icon.research.set_sail",
+    "source": "research_50x50_2.99.png",
+    "x": 3650,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/shipwright.png",
+    "selector": ".research_icon.research.shipwright.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 3700,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/shipwright.png",
+    "selector": ".research_icon.research.shipwright",
+    "source": "research_50x50_2.99.png",
+    "x": 3750,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/siege_breaker.png",
+    "selector": ".research_icon.research.siege_breaker.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 3800,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/siege_breaker.png",
+    "selector": ".research_icon.research.siege_breaker",
+    "source": "research_50x50_2.99.png",
+    "x": 3850,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/slinger.png",
+    "selector": ".research_icon.research.slinger.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 3900,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/slinger.png",
+    "selector": ".research_icon.research.slinger",
+    "source": "research_50x50_2.99.png",
+    "x": 3950,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/small_transporter.png",
+    "selector": ".research_icon.research.small_transporter.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 4000,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/small_transporter.png",
+    "selector": ".research_icon.research.small_transporter",
+    "source": "research_50x50_2.99.png",
+    "x": 4050,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/stone_storm.png",
+    "selector": ".research_icon.research.stone_storm.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 4100,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/stone_storm.png",
+    "selector": ".research_icon.research.stone_storm",
+    "source": "research_50x50_2.99.png",
+    "x": 4150,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/strong_wine.png",
+    "selector": ".research_icon.research.strong_wine.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 4200,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/strong_wine.png",
+    "selector": ".research_icon.research.strong_wine",
+    "source": "research_50x50_2.99.png",
+    "x": 4250,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/sword.png",
+    "selector": ".research_icon.research.sword.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 4300,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/sword.png",
+    "selector": ".research_icon.research.sword",
+    "source": "research_50x50_2.99.png",
+    "x": 4350,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/take_over.png",
+    "selector": ".research_icon.research.take_over.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 4400,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/take_over.png",
+    "selector": ".research_icon.research.take_over",
+    "source": "research_50x50_2.99.png",
+    "x": 4450,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/take_over_old.png",
+    "selector": ".research_icon.research.take_over_old.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 4500,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/take_over_old.png",
+    "selector": ".research_icon.research.take_over_old",
+    "source": "research_50x50_2.99.png",
+    "x": 4550,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/temple_looting.png",
+    "selector": ".research_icon.research.temple_looting.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 4600,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/temple_looting.png",
+    "selector": ".research_icon.research.temple_looting",
+    "source": "research_50x50_2.99.png",
+    "x": 4650,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/town_guard.png",
+    "selector": ".research_icon.research.town_guard.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 4700,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/town_guard.png",
+    "selector": ".research_icon.research.town_guard",
+    "source": "research_50x50_2.99.png",
+    "x": 4750,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/trireme.png",
+    "selector": ".research_icon.research.trireme.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 4800,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/trireme.png",
+    "selector": ".research_icon.research.trireme",
+    "source": "research_50x50_2.99.png",
+    "x": 4850,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50_inactive/units_claim.png",
+    "selector": ".research_icon.research.units_claim.inactive",
+    "source": "research_50x50_2.99.png",
+    "x": 4900,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "file": "research50/units_claim.png",
+    "selector": ".research_icon.research.units_claim",
+    "source": "research_50x50_2.99.png",
+    "x": 4950,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  }
+]

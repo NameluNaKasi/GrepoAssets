@@ -1,0 +1,522 @@
+{
+  "commands/attack_in.png": {
+    "source": "overviews__attack_in.png",
+    "box": null,
+    "size": [
+      25,
+      25
+    ]
+  },
+  "commands/attack_out.png": {
+    "source": "overviews__attack_out.png",
+    "box": null,
+    "size": [
+      25,
+      25
+    ]
+  },
+  "commands/report_header_arrow_green.png": {
+    "source": "report__report_header_arrow_green.png",
+    "box": null,
+    "size": [
+      198,
+      56
+    ]
+  },
+  "commands/arrival.png": {
+    "source": "towninfo__arrival.png",
+    "box": null,
+    "size": [
+      30,
+      30
+    ]
+  },
+  "commands/attack.png": {
+    "source": "towninfo__attack.png",
+    "box": null,
+    "size": [
+      50,
+      50
+    ]
+  },
+  "attack_types46/attack.png": {
+    "source": "towninfo__attack_type__attack.png",
+    "box": [
+      0,
+      48,
+      46,
+      94
+    ],
+    "size": [
+      46,
+      46
+    ]
+  },
+  "attack_types46_inactive/attack.png": {
+    "source": "towninfo__attack_type__attack.png",
+    "box": [
+      0,
+      0,
+      46,
+      46
+    ],
+    "size": [
+      46,
+      46
+    ]
+  },
+  "attack_types46/breach.png": {
+    "source": "towninfo__attack_type__breach.png",
+    "box": [
+      0,
+      48,
+      46,
+      94
+    ],
+    "size": [
+      46,
+      46
+    ]
+  },
+  "attack_types46_inactive/breach.png": {
+    "source": "towninfo__attack_type__breach.png",
+    "box": [
+      0,
+      0,
+      46,
+      46
+    ],
+    "size": [
+      46,
+      46
+    ]
+  },
+  "attack_types46/portal_attack_olympus.png": {
+    "source": "towninfo__attack_type__portal_attack_olympus.png",
+    "box": [
+      0,
+      48,
+      46,
+      94
+    ],
+    "size": [
+      46,
+      46
+    ]
+  },
+  "attack_types46_inactive/portal_attack_olympus.png": {
+    "source": "towninfo__attack_type__portal_attack_olympus.png",
+    "box": [
+      0,
+      0,
+      46,
+      46
+    ],
+    "size": [
+      46,
+      46
+    ]
+  },
+  "attack_types46/portal_revolt_olympus.png": {
+    "source": "towninfo__attack_type__portal_revolt_olympus.png",
+    "box": [
+      0,
+      48,
+      46,
+      94
+    ],
+    "size": [
+      46,
+      46
+    ]
+  },
+  "attack_types46_inactive/portal_revolt_olympus.png": {
+    "source": "towninfo__attack_type__portal_revolt_olympus.png",
+    "box": [
+      0,
+      0,
+      46,
+      46
+    ],
+    "size": [
+      46,
+      46
+    ]
+  },
+  "attack_types46/raise.png": {
+    "source": "towninfo__attack_type__raise.png",
+    "box": [
+      0,
+      48,
+      46,
+      94
+    ],
+    "size": [
+      46,
+      46
+    ]
+  },
+  "attack_types46_inactive/raise.png": {
+    "source": "towninfo__attack_type__raise.png",
+    "box": [
+      0,
+      0,
+      46,
+      46
+    ],
+    "size": [
+      46,
+      46
+    ]
+  },
+  "attack_types46/res.png": {
+    "source": "towninfo__attack_type__res.png",
+    "box": [
+      0,
+      48,
+      46,
+      94
+    ],
+    "size": [
+      46,
+      46
+    ]
+  },
+  "attack_types46_inactive/res.png": {
+    "source": "towninfo__attack_type__res.png",
+    "box": [
+      0,
+      0,
+      46,
+      46
+    ],
+    "size": [
+      46,
+      46
+    ]
+  },
+  "attack_types46/revolt.png": {
+    "source": "towninfo__attack_type__revolt.png",
+    "box": [
+      0,
+      48,
+      46,
+      94
+    ],
+    "size": [
+      46,
+      46
+    ]
+  },
+  "attack_types46_inactive/revolt.png": {
+    "source": "towninfo__attack_type__revolt.png",
+    "box": [
+      0,
+      0,
+      46,
+      46
+    ],
+    "size": [
+      46,
+      46
+    ]
+  },
+  "attack_types46/stone_storm.png": {
+    "source": "towninfo__attack_type__stone_storm.png",
+    "box": [
+      0,
+      48,
+      46,
+      94
+    ],
+    "size": [
+      46,
+      46
+    ]
+  },
+  "attack_types46_inactive/stone_storm.png": {
+    "source": "towninfo__attack_type__stone_storm.png",
+    "box": [
+      0,
+      0,
+      46,
+      46
+    ],
+    "size": [
+      46,
+      46
+    ]
+  },
+  "attack_types46/troops.png": {
+    "source": "towninfo__attack_type__troops.png",
+    "box": [
+      0,
+      48,
+      46,
+      94
+    ],
+    "size": [
+      46,
+      46
+    ]
+  },
+  "attack_types46_inactive/troops.png": {
+    "source": "towninfo__attack_type__troops.png",
+    "box": [
+      0,
+      0,
+      46,
+      46
+    ],
+    "size": [
+      46,
+      46
+    ]
+  },
+  "commands/conquer.png": {
+    "source": "towninfo__conquer.png",
+    "box": null,
+    "size": [
+      50,
+      50
+    ]
+  },
+  "commands/espionage.png": {
+    "source": "towninfo__espionage_2.67.png",
+    "box": null,
+    "size": [
+      50,
+      50
+    ]
+  },
+  "commands/portal.png": {
+    "source": "towninfo__portal.png",
+    "box": null,
+    "size": [
+      30,
+      30
+    ]
+  },
+  "commands/powers_shield.png": {
+    "source": "towninfo__powers_shield.png",
+    "box": null,
+    "size": [
+      208,
+      208
+    ]
+  },
+  "commands/support.png": {
+    "source": "towninfo__support.png",
+    "box": null,
+    "size": [
+      50,
+      50
+    ]
+  },
+  "commands/take_over.png": {
+    "source": "towninfo__take_over.png",
+    "box": null,
+    "size": [
+      50,
+      50
+    ]
+  },
+  "commands/traveltime.png": {
+    "source": "towninfo__traveltime.png",
+    "box": null,
+    "size": [
+      30,
+      30
+    ]
+  },
+  "commands/attack_land.png": {
+    "source": "unit_overview__attack_land.png",
+    "box": null,
+    "size": [
+      32,
+      32
+    ]
+  },
+  "attack_types32/attack_portal_revolt_olympus.png": {
+    "source": "autogenerated__unit_overview__attack_type_808f4c8.png",
+    "box": [
+      0,
+      64,
+      32,
+      96
+    ],
+    "size": [
+      32,
+      32
+    ]
+  },
+  "attack_types32/conquer.png": {
+    "source": "autogenerated__unit_overview__attack_type_808f4c8.png",
+    "box": [
+      64,
+      96,
+      96,
+      128
+    ],
+    "size": [
+      32,
+      32
+    ]
+  },
+  "attack_types32/revolt.png": {
+    "source": "autogenerated__unit_overview__attack_type_808f4c8.png",
+    "box": [
+      128,
+      64,
+      160,
+      96
+    ],
+    "size": [
+      32,
+      32
+    ]
+  },
+  "attack_types32/revolt_arising.png": {
+    "source": "autogenerated__unit_overview__attack_type_808f4c8.png",
+    "box": [
+      128,
+      96,
+      160,
+      128
+    ],
+    "size": [
+      32,
+      32
+    ]
+  },
+  "attack_types32/revolt_running.png": {
+    "source": "autogenerated__unit_overview__attack_type_808f4c8.png",
+    "box": [
+      0,
+      128,
+      32,
+      160
+    ],
+    "size": [
+      32,
+      32
+    ]
+  },
+  "attack_types32/conqueror.png": {
+    "source": "autogenerated__unit_overview__attack_type_808f4c8.png",
+    "box": [
+      96,
+      64,
+      128,
+      96
+    ],
+    "size": [
+      32,
+      32
+    ]
+  },
+  "attack_types32/portal_revolt_olympus.png": {
+    "source": "autogenerated__unit_overview__attack_type_808f4c8.png",
+    "box": [
+      0,
+      64,
+      32,
+      96
+    ],
+    "size": [
+      32,
+      32
+    ]
+  },
+  "movements60/espionage.png": {
+    "source": "autogenerated__activities__activities_movements_750ff15.png",
+    "box": [
+      180,
+      0,
+      240,
+      60
+    ],
+    "size": [
+      60,
+      60
+    ]
+  },
+  "movements60/revolt.png": {
+    "source": "autogenerated__activities__activities_movements_750ff15.png",
+    "box": [
+      120,
+      180,
+      180,
+      240
+    ],
+    "size": [
+      60,
+      60
+    ]
+  },
+  "movements60/revolt_arising.png": {
+    "source": "autogenerated__activities__activities_movements_750ff15.png",
+    "box": [
+      180,
+      180,
+      240,
+      240
+    ],
+    "size": [
+      60,
+      60
+    ]
+  },
+  "movements60/revolt_running.png": {
+    "source": "autogenerated__activities__activities_movements_750ff15.png",
+    "box": [
+      240,
+      0,
+      300,
+      60
+    ],
+    "size": [
+      60,
+      60
+    ]
+  },
+  "movements60/conqueror.png": {
+    "source": "autogenerated__activities__activities_movements_750ff15.png",
+    "box": [
+      120,
+      120,
+      180,
+      180
+    ],
+    "size": [
+      60,
+      60
+    ]
+  },
+  "commands/luck.png": {
+    "source": "report__fight_report_icons.png",
+    "box": [
+      20,
+      0,
+      40,
+      20
+    ],
+    "size": [
+      20,
+      20
+    ]
+  },
+  "commands/nightbonus.png": {
+    "source": "report__fight_report_icons.png",
+    "box": [
+      60,
+      0,
+      80,
+      20
+    ],
+    "size": [
+      20,
+      20
+    ]
+  }
+}

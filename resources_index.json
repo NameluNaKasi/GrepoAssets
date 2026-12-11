@@ -1,0 +1,247 @@
+{
+  "rewards70/coins_active.png": {
+    "source": "circle_rewards_b46251d.png",
+    "x": 70,
+    "y": 0,
+    "width": 70,
+    "height": 70
+  },
+  "rewards70/culturelevel_active.png": {
+    "source": "circle_rewards_b46251d.png",
+    "x": 0,
+    "y": 70,
+    "width": 70,
+    "height": 70
+  },
+  "reports/luck.png": {
+    "source": "reports_spritesheet_02096cd.png",
+    "x": 174,
+    "y": 224,
+    "width": 20,
+    "height": 20
+  },
+  "reports/stone_hail.png": {
+    "source": "reports_spritesheet_02096cd.png",
+    "x": 234,
+    "y": 224,
+    "width": 20,
+    "height": 20
+  },
+  "resources_small/all.png": {
+    "source": "resources_small_2.95.png",
+    "x": 0,
+    "y": 16,
+    "width": 22,
+    "height": 16
+  },
+  "resources_small/all_with_gold.png": {
+    "source": "resources_small_2.95.png",
+    "x": 0,
+    "y": 80,
+    "width": 22,
+    "height": 16
+  },
+  "resources_small/battlepoints.png": {
+    "source": "resources_small_2.95.png",
+    "x": 0,
+    "y": 162,
+    "width": 18,
+    "height": 17
+  },
+  "resources_small/coinsofwar.png": {
+    "source": "resources_small_2.95.png",
+    "x": 0,
+    "y": 128,
+    "width": 18,
+    "height": 17
+  },
+  "resources_small/coinsofwisdom.png": {
+    "source": "resources_small_2.95.png",
+    "x": 0,
+    "y": 145,
+    "width": 18,
+    "height": 17
+  },
+  "resources_small/favor.png": {
+    "source": "resources_small_2.95.png",
+    "x": 0,
+    "y": 96,
+    "width": 22,
+    "height": 16
+  },
+  "resources_small/gold.png": {
+    "source": "resources_small_2.95.png",
+    "x": 0,
+    "y": 0,
+    "width": 22,
+    "height": 16
+  },
+  "resources_small/iron.png": {
+    "source": "resources_small_2.95.png",
+    "x": 0,
+    "y": 48,
+    "width": 22,
+    "height": 16
+  },
+  "resources_small/population.png": {
+    "source": "resources_small_2.95.png",
+    "x": 0,
+    "y": 112,
+    "width": 22,
+    "height": 16
+  },
+  "resources_small/stone.png": {
+    "source": "resources_small_2.95.png",
+    "x": 0,
+    "y": 64,
+    "width": 22,
+    "height": 16
+  },
+  "resources_small/wood.png": {
+    "source": "resources_small_2.95.png",
+    "x": 0,
+    "y": 32,
+    "width": 22,
+    "height": 16
+  },
+  "resources/favor.png": {
+    "source": "resources_size30_e5ca7d1.png",
+    "x": 0,
+    "y": 60,
+    "width": 30,
+    "height": 30
+  },
+  "resources/fury.png": {
+    "source": "resources_size30_e5ca7d1.png",
+    "x": 90,
+    "y": 0,
+    "width": 30,
+    "height": 30
+  },
+  "resources/gold.png": {
+    "source": "resources_size30_e5ca7d1.png",
+    "x": 60,
+    "y": 30,
+    "width": 30,
+    "height": 30
+  },
+  "resources/iron.png": {
+    "source": "resources_size30_e5ca7d1.png",
+    "x": 0,
+    "y": 0,
+    "width": 30,
+    "height": 30
+  },
+  "resources/population.png": {
+    "source": "resources_size30_e5ca7d1.png",
+    "x": 30,
+    "y": 60,
+    "width": 30,
+    "height": 30
+  },
+  "resources/stone.png": {
+    "source": "resources_size30_e5ca7d1.png",
+    "x": 30,
+    "y": 0,
+    "width": 30,
+    "height": 30
+  },
+  "resources/storage.png": {
+    "source": "resources_size30_e5ca7d1.png",
+    "x": 60,
+    "y": 60,
+    "width": 30,
+    "height": 30
+  },
+  "resources/time.png": {
+    "source": "resources_size30_e5ca7d1.png",
+    "x": 30,
+    "y": 30,
+    "width": 30,
+    "height": 30
+  },
+  "resources/unit.png": {
+    "source": "resources_size30_e5ca7d1.png",
+    "x": 60,
+    "y": 0,
+    "width": 30,
+    "height": 30
+  },
+  "resources/wood.png": {
+    "source": "resources_size30_e5ca7d1.png",
+    "x": 0,
+    "y": 30,
+    "width": 30,
+    "height": 30
+  },
+  "resources50/all_resources.png": {
+    "source": "resources_size50_c4991a9.png",
+    "x": 0,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  "resources50/favor.png": {
+    "source": "resources_size50_c4991a9.png",
+    "x": 50,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  "resources50/fury.png": {
+    "source": "resources_size50_c4991a9.png",
+    "x": 0,
+    "y": 50,
+    "width": 50,
+    "height": 50
+  },
+  "resources50/iron.png": {
+    "source": "resources_size50_c4991a9.png",
+    "x": 50,
+    "y": 50,
+    "width": 50,
+    "height": 50
+  },
+  "resources50/stone.png": {
+    "source": "resources_size50_c4991a9.png",
+    "x": 100,
+    "y": 0,
+    "width": 50,
+    "height": 50
+  },
+  "resources50/wood.png": {
+    "source": "resources_size50_c4991a9.png",
+    "x": 100,
+    "y": 50,
+    "width": 50,
+    "height": 50
+  },
+  "quest44/culture_point.png": {
+    "source": "quest_type_6a0aa5b.png",
+    "x": 132,
+    "y": 88,
+    "width": 44,
+    "height": 44
+  },
+  "quest44/store_silver.png": {
+    "source": "quest_type_6a0aa5b.png",
+    "x": 220,
+    "y": 132,
+    "width": 44,
+    "height": 44
+  },
+  "culture/culture.png": {
+    "source": "culture_25x25.png",
+    "x": 0,
+    "y": 0,
+    "width": 25,
+    "height": 25
+  },
+  "resources/culture.png": {
+    "source": "resources_2.32.png",
+    "x": 0,
+    "y": 210,
+    "width": 30,
+    "height": 30
+  }
+}

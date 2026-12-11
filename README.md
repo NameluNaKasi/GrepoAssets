@@ -1,19 +1,35 @@
 # GrepoAssets
 
-GrepoAssets is an unofficial, non-commercial Grepolis fan project providing individual unit and hero icons for community tools and in-game BBCode reports, including GrepoSurCas.
+GrepoAssets is an unofficial, non-commercial Grepolis fan project providing individual game icons for community tools and in-game BBCode reports, including GrepoBBMG.
 
-## Version 1.1
+## Version 1.4
 
-The collection contains 140 PNG icons:
+The library contains 1,685 PNG files, including the original test image.
 
-| Directory | Content | Size | Count |
-| --- | --- | --- | ---: |
-| `units/` | Units | 40 × 40 px | 32 |
-| `heroes/` | Heroes | 40 × 40 px | 38 |
-| `units90/` | Units | 90 × 90 px | 32 |
-| `heroes90/` | Heroes | 90 × 90 px | 38 |
+- 395 unit, hero and unknown icons in 25, 40, 50, 70 and 90 px sizes.
+- 888 power icons in 45, 60 and 86 px sizes.
+- 200 research icons, including inactive variants.
+- 22 building icons and 32 god icons.
+- Resources, battle reports, command types, troop movements, arrows and map markers.
 
-`icons.json` contains the icon mapping. Individual icons were extracted from supplied WebP copies of the original game sprite sheets using the in-game CSS coordinates, without resizing or intentional alteration of their visual appearance.
+Existing asset paths are retained. Individual icons are extracted using game CSS coordinates. Original command sprite sheets are excluded from this release.
+
+## Index files
+
+- `icons.json`
+- `commands_index.json`
+- `movements_index.json`
+- `powers_index.json`
+- `research_index.json`
+- `resources_index.json`
+
+## Usage
+
+Base URL: https://namelunakasi.github.io/GrepoAssets/
+
+Example: https://namelunakasi.github.io/GrepoAssets/units/sword.png
+
+The visual HTML catalog can be opened locally to browse icons, filter by category and size, and copy asset names and URLs.
 
 ## Copyright and disclaimer
 

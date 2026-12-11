@@ -159,6 +159,16 @@
       "path": "units/siren.png",
       "x": 160,
       "y": 280
+    },
+    "unknown": {
+      "path": "units/unknown.png",
+      "x": 320,
+      "y": 240
+    },
+    "unknown_naval": {
+      "path": "units/unknown_naval.png",
+      "x": 0,
+      "y": 320
     }
   },
   "heroes": {
@@ -351,6 +361,41 @@
       "path": "heroes/zuretha.png",
       "x": 200,
       "y": 320
+    },
+    "achilles": {
+      "path": "heroes/achilles.png",
+      "x": 0,
+      "y": 0
+    },
+    "deryntes": {
+      "path": "heroes/deryntes.png",
+      "x": 200,
+      "y": 40
+    },
+    "ephialtes": {
+      "path": "heroes/ephialtes.png",
+      "x": 200,
+      "y": 80
+    },
+    "theseus": {
+      "path": "heroes/theseus.png",
+      "x": 320,
+      "y": 160
+    },
+    "unknown_hero": {
+      "path": "heroes/unknown_hero.png",
+      "x": 320,
+      "y": 280
+    },
+    "vedouma": {
+      "path": "heroes/vedouma.png",
+      "x": 80,
+      "y": 320
+    },
+    "xanthos": {
+      "path": "heroes/xanthos.png",
+      "x": 120,
+      "y": 320
     }
   },
   "units90": {
@@ -513,6 +558,16 @@
       "path": "units90/siren.png",
       "x": 360,
       "y": 630
+    },
+    "unknown": {
+      "path": "units90/unknown.png",
+      "x": 720,
+      "y": 540
+    },
+    "unknown_naval": {
+      "path": "units90/unknown_naval.png",
+      "x": 0,
+      "y": 720
     }
   },
   "heroes90": {
@@ -705,6 +760,1238 @@
       "path": "heroes90/zuretha.png",
       "x": 450,
       "y": 720
+    },
+    "achilles": {
+      "path": "heroes90/achilles.png",
+      "x": 0,
+      "y": 0
+    },
+    "deryntes": {
+      "path": "heroes90/deryntes.png",
+      "x": 450,
+      "y": 90
+    },
+    "ephialtes": {
+      "path": "heroes90/ephialtes.png",
+      "x": 450,
+      "y": 180
+    },
+    "theseus": {
+      "path": "heroes90/theseus.png",
+      "x": 720,
+      "y": 360
+    },
+    "unknown_hero": {
+      "path": "heroes90/unknown_hero.png",
+      "x": 720,
+      "y": 630
+    },
+    "vedouma": {
+      "path": "heroes90/vedouma.png",
+      "x": 180,
+      "y": 720
+    },
+    "xanthos": {
+      "path": "heroes90/xanthos.png",
+      "x": 270,
+      "y": 720
+    }
+  },
+  "heroes25": {
+    "achilles": {
+      "path": "heroes25/achilles.png",
+      "x": 0,
+      "y": 0
+    },
+    "agamemnon": {
+      "path": "heroes25/agamemnon.png",
+      "x": 25,
+      "y": 0
+    },
+    "ajax": {
+      "path": "heroes25/ajax.png",
+      "x": 0,
+      "y": 25
+    },
+    "alexandrios": {
+      "path": "heroes25/alexandrios.png",
+      "x": 25,
+      "y": 25
+    },
+    "andromeda": {
+      "path": "heroes25/andromeda.png",
+      "x": 50,
+      "y": 0
+    },
+    "anysia": {
+      "path": "heroes25/anysia.png",
+      "x": 50,
+      "y": 25
+    },
+    "apheledes": {
+      "path": "heroes25/apheledes.png",
+      "x": 0,
+      "y": 50
+    },
+    "argus": {
+      "path": "heroes25/argus.png",
+      "x": 50,
+      "y": 50
+    },
+    "aristotle": {
+      "path": "heroes25/aristotle.png",
+      "x": 75,
+      "y": 0
+    },
+    "atalanta": {
+      "path": "heroes25/atalanta.png",
+      "x": 75,
+      "y": 25
+    },
+    "cheiron": {
+      "path": "heroes25/cheiron.png",
+      "x": 100,
+      "y": 75
+    },
+    "christopholus": {
+      "path": "heroes25/christopholus.png",
+      "x": 0,
+      "y": 100
+    },
+    "daidalos": {
+      "path": "heroes25/daidalos.png",
+      "x": 50,
+      "y": 100
+    },
+    "deimos": {
+      "path": "heroes25/deimos.png",
+      "x": 75,
+      "y": 100
+    },
+    "democritus": {
+      "path": "heroes25/democritus.png",
+      "x": 100,
+      "y": 100
+    },
+    "deryntes": {
+      "path": "heroes25/deryntes.png",
+      "x": 125,
+      "y": 25
+    },
+    "ephialtes": {
+      "path": "heroes25/ephialtes.png",
+      "x": 125,
+      "y": 50
+    },
+    "eurybia": {
+      "path": "heroes25/eurybia.png",
+      "x": 125,
+      "y": 75
+    },
+    "ferkyon": {
+      "path": "heroes25/ferkyon.png",
+      "x": 125,
+      "y": 100
+    },
+    "hector": {
+      "path": "heroes25/hector.png",
+      "x": 100,
+      "y": 125
+    },
+    "helen": {
+      "path": "heroes25/helen.png",
+      "x": 125,
+      "y": 125
+    },
+    "hercules": {
+      "path": "heroes25/hercules.png",
+      "x": 150,
+      "y": 0
+    },
+    "iason": {
+      "path": "heroes25/iason.png",
+      "x": 150,
+      "y": 50
+    },
+    "leonidas": {
+      "path": "heroes25/leonidas.png",
+      "x": 150,
+      "y": 100
+    },
+    "lysippe": {
+      "path": "heroes25/lysippe.png",
+      "x": 150,
+      "y": 125
+    },
+    "medea": {
+      "path": "heroes25/medea.png",
+      "x": 25,
+      "y": 150
+    },
+    "melousa": {
+      "path": "heroes25/melousa.png",
+      "x": 75,
+      "y": 150
+    },
+    "mihalis": {
+      "path": "heroes25/mihalis.png",
+      "x": 100,
+      "y": 150
+    },
+    "odysseus": {
+      "path": "heroes25/odysseus.png",
+      "x": 175,
+      "y": 0
+    },
+    "orpheus": {
+      "path": "heroes25/orpheus.png",
+      "x": 175,
+      "y": 25
+    },
+    "pariphaistes": {
+      "path": "heroes25/pariphaistes.png",
+      "x": 175,
+      "y": 50
+    },
+    "pelops": {
+      "path": "heroes25/pelops.png",
+      "x": 175,
+      "y": 100
+    },
+    "perseus": {
+      "path": "heroes25/perseus.png",
+      "x": 175,
+      "y": 125
+    },
+    "philoctetes": {
+      "path": "heroes25/philoctetes.png",
+      "x": 175,
+      "y": 150
+    },
+    "rekonos": {
+      "path": "heroes25/rekonos.png",
+      "x": 0,
+      "y": 175
+    },
+    "telemachos": {
+      "path": "heroes25/telemachos.png",
+      "x": 200,
+      "y": 25
+    },
+    "terylea": {
+      "path": "heroes25/terylea.png",
+      "x": 200,
+      "y": 50
+    },
+    "themistokles": {
+      "path": "heroes25/themistokles.png",
+      "x": 200,
+      "y": 75
+    },
+    "theseus": {
+      "path": "heroes25/theseus.png",
+      "x": 200,
+      "y": 100
+    },
+    "unknown_hero": {
+      "path": "heroes25/unknown_hero.png",
+      "x": 200,
+      "y": 175
+    },
+    "urephon": {
+      "path": "heroes25/urephon.png",
+      "x": 25,
+      "y": 200
+    },
+    "vedouma": {
+      "path": "heroes25/vedouma.png",
+      "x": 50,
+      "y": 200
+    },
+    "xanthos": {
+      "path": "heroes25/xanthos.png",
+      "x": 75,
+      "y": 200
+    },
+    "ylestres": {
+      "path": "heroes25/ylestres.png",
+      "x": 100,
+      "y": 200
+    },
+    "zuretha": {
+      "path": "heroes25/zuretha.png",
+      "x": 125,
+      "y": 200
+    }
+  },
+  "units25": {
+    "archer": {
+      "path": "units25/archer.png",
+      "x": 25,
+      "y": 50
+    },
+    "attack_ship": {
+      "path": "units25/attack_ship.png",
+      "x": 75,
+      "y": 50
+    },
+    "big_transporter": {
+      "path": "units25/big_transporter.png",
+      "x": 0,
+      "y": 75
+    },
+    "bireme": {
+      "path": "units25/bireme.png",
+      "x": 25,
+      "y": 75
+    },
+    "calydonian_boar": {
+      "path": "units25/calydonian_boar.png",
+      "x": 50,
+      "y": 75
+    },
+    "catapult": {
+      "path": "units25/catapult.png",
+      "x": 75,
+      "y": 75
+    },
+    "centaur": {
+      "path": "units25/centaur.png",
+      "x": 100,
+      "y": 0
+    },
+    "cerberus": {
+      "path": "units25/cerberus.png",
+      "x": 100,
+      "y": 25
+    },
+    "chariot": {
+      "path": "units25/chariot.png",
+      "x": 100,
+      "y": 50
+    },
+    "colonize_ship": {
+      "path": "units25/colonize_ship.png",
+      "x": 25,
+      "y": 100
+    },
+    "demolition_ship": {
+      "path": "units25/demolition_ship.png",
+      "x": 125,
+      "y": 0
+    },
+    "fury": {
+      "path": "units25/fury.png",
+      "x": 0,
+      "y": 125
+    },
+    "godsent": {
+      "path": "units25/godsent.png",
+      "x": 25,
+      "y": 125
+    },
+    "griffin": {
+      "path": "units25/griffin.png",
+      "x": 50,
+      "y": 125
+    },
+    "harpy": {
+      "path": "units25/harpy.png",
+      "x": 75,
+      "y": 125
+    },
+    "hoplite": {
+      "path": "units25/hoplite.png",
+      "x": 150,
+      "y": 25
+    },
+    "ladon": {
+      "path": "units25/ladon.png",
+      "x": 150,
+      "y": 75
+    },
+    "manticore": {
+      "path": "units25/manticore.png",
+      "x": 0,
+      "y": 150
+    },
+    "medusa": {
+      "path": "units25/medusa.png",
+      "x": 50,
+      "y": 150
+    },
+    "militia": {
+      "path": "units25/militia.png",
+      "x": 125,
+      "y": 150
+    },
+    "minotaur": {
+      "path": "units25/minotaur.png",
+      "x": 150,
+      "y": 150
+    },
+    "pegasus": {
+      "path": "units25/pegasus.png",
+      "x": 175,
+      "y": 75
+    },
+    "rider": {
+      "path": "units25/rider.png",
+      "x": 25,
+      "y": 175
+    },
+    "satyr": {
+      "path": "units25/satyr.png",
+      "x": 50,
+      "y": 175
+    },
+    "sea_monster": {
+      "path": "units25/sea_monster.png",
+      "x": 75,
+      "y": 175
+    },
+    "siren": {
+      "path": "units25/siren.png",
+      "x": 100,
+      "y": 175
+    },
+    "slinger": {
+      "path": "units25/slinger.png",
+      "x": 125,
+      "y": 175
+    },
+    "small_transporter": {
+      "path": "units25/small_transporter.png",
+      "x": 150,
+      "y": 175
+    },
+    "spartoi": {
+      "path": "units25/spartoi.png",
+      "x": 175,
+      "y": 175
+    },
+    "sword": {
+      "path": "units25/sword.png",
+      "x": 200,
+      "y": 0
+    },
+    "trireme": {
+      "path": "units25/trireme.png",
+      "x": 200,
+      "y": 125
+    },
+    "unknown": {
+      "path": "units25/unknown.png",
+      "x": 200,
+      "y": 150
+    },
+    "unknown_naval": {
+      "path": "units25/unknown_naval.png",
+      "x": 0,
+      "y": 200
+    },
+    "zyklop": {
+      "path": "units25/zyklop.png",
+      "x": 150,
+      "y": 200
+    }
+  },
+  "heroes50": {
+    "achilles": {
+      "path": "heroes50/achilles.png",
+      "x": 0,
+      "y": 0
+    },
+    "agamemnon": {
+      "path": "heroes50/agamemnon.png",
+      "x": 50,
+      "y": 0
+    },
+    "ajax": {
+      "path": "heroes50/ajax.png",
+      "x": 0,
+      "y": 50
+    },
+    "alexandrios": {
+      "path": "heroes50/alexandrios.png",
+      "x": 50,
+      "y": 50
+    },
+    "andromeda": {
+      "path": "heroes50/andromeda.png",
+      "x": 100,
+      "y": 0
+    },
+    "anysia": {
+      "path": "heroes50/anysia.png",
+      "x": 100,
+      "y": 50
+    },
+    "apheledes": {
+      "path": "heroes50/apheledes.png",
+      "x": 0,
+      "y": 100
+    },
+    "argus": {
+      "path": "heroes50/argus.png",
+      "x": 100,
+      "y": 100
+    },
+    "aristotle": {
+      "path": "heroes50/aristotle.png",
+      "x": 150,
+      "y": 0
+    },
+    "atalanta": {
+      "path": "heroes50/atalanta.png",
+      "x": 150,
+      "y": 50
+    },
+    "cheiron": {
+      "path": "heroes50/cheiron.png",
+      "x": 200,
+      "y": 150
+    },
+    "christopholus": {
+      "path": "heroes50/christopholus.png",
+      "x": 0,
+      "y": 200
+    },
+    "daidalos": {
+      "path": "heroes50/daidalos.png",
+      "x": 100,
+      "y": 200
+    },
+    "deimos": {
+      "path": "heroes50/deimos.png",
+      "x": 150,
+      "y": 200
+    },
+    "democritus": {
+      "path": "heroes50/democritus.png",
+      "x": 200,
+      "y": 200
+    },
+    "deryntes": {
+      "path": "heroes50/deryntes.png",
+      "x": 250,
+      "y": 50
+    },
+    "ephialtes": {
+      "path": "heroes50/ephialtes.png",
+      "x": 250,
+      "y": 100
+    },
+    "eurybia": {
+      "path": "heroes50/eurybia.png",
+      "x": 250,
+      "y": 150
+    },
+    "ferkyon": {
+      "path": "heroes50/ferkyon.png",
+      "x": 250,
+      "y": 200
+    },
+    "hector": {
+      "path": "heroes50/hector.png",
+      "x": 200,
+      "y": 250
+    },
+    "helen": {
+      "path": "heroes50/helen.png",
+      "x": 250,
+      "y": 250
+    },
+    "hercules": {
+      "path": "heroes50/hercules.png",
+      "x": 300,
+      "y": 0
+    },
+    "iason": {
+      "path": "heroes50/iason.png",
+      "x": 300,
+      "y": 100
+    },
+    "leonidas": {
+      "path": "heroes50/leonidas.png",
+      "x": 300,
+      "y": 200
+    },
+    "lysippe": {
+      "path": "heroes50/lysippe.png",
+      "x": 300,
+      "y": 250
+    },
+    "medea": {
+      "path": "heroes50/medea.png",
+      "x": 50,
+      "y": 300
+    },
+    "melousa": {
+      "path": "heroes50/melousa.png",
+      "x": 150,
+      "y": 300
+    },
+    "mihalis": {
+      "path": "heroes50/mihalis.png",
+      "x": 200,
+      "y": 300
+    },
+    "odysseus": {
+      "path": "heroes50/odysseus.png",
+      "x": 350,
+      "y": 0
+    },
+    "orpheus": {
+      "path": "heroes50/orpheus.png",
+      "x": 350,
+      "y": 50
+    },
+    "pariphaistes": {
+      "path": "heroes50/pariphaistes.png",
+      "x": 350,
+      "y": 100
+    },
+    "pelops": {
+      "path": "heroes50/pelops.png",
+      "x": 350,
+      "y": 200
+    },
+    "perseus": {
+      "path": "heroes50/perseus.png",
+      "x": 350,
+      "y": 250
+    },
+    "philoctetes": {
+      "path": "heroes50/philoctetes.png",
+      "x": 350,
+      "y": 300
+    },
+    "rekonos": {
+      "path": "heroes50/rekonos.png",
+      "x": 0,
+      "y": 350
+    },
+    "telemachos": {
+      "path": "heroes50/telemachos.png",
+      "x": 400,
+      "y": 50
+    },
+    "terylea": {
+      "path": "heroes50/terylea.png",
+      "x": 400,
+      "y": 100
+    },
+    "themistokles": {
+      "path": "heroes50/themistokles.png",
+      "x": 400,
+      "y": 150
+    },
+    "theseus": {
+      "path": "heroes50/theseus.png",
+      "x": 400,
+      "y": 200
+    },
+    "unknown_hero": {
+      "path": "heroes50/unknown_hero.png",
+      "x": 400,
+      "y": 350
+    },
+    "urephon": {
+      "path": "heroes50/urephon.png",
+      "x": 50,
+      "y": 400
+    },
+    "vedouma": {
+      "path": "heroes50/vedouma.png",
+      "x": 100,
+      "y": 400
+    },
+    "xanthos": {
+      "path": "heroes50/xanthos.png",
+      "x": 150,
+      "y": 400
+    },
+    "ylestres": {
+      "path": "heroes50/ylestres.png",
+      "x": 200,
+      "y": 400
+    },
+    "zuretha": {
+      "path": "heroes50/zuretha.png",
+      "x": 250,
+      "y": 400
+    }
+  },
+  "units50": {
+    "archer": {
+      "path": "units50/archer.png",
+      "x": 50,
+      "y": 100
+    },
+    "attack_ship": {
+      "path": "units50/attack_ship.png",
+      "x": 150,
+      "y": 100
+    },
+    "big_transporter": {
+      "path": "units50/big_transporter.png",
+      "x": 0,
+      "y": 150
+    },
+    "bireme": {
+      "path": "units50/bireme.png",
+      "x": 50,
+      "y": 150
+    },
+    "calydonian_boar": {
+      "path": "units50/calydonian_boar.png",
+      "x": 100,
+      "y": 150
+    },
+    "catapult": {
+      "path": "units50/catapult.png",
+      "x": 150,
+      "y": 150
+    },
+    "centaur": {
+      "path": "units50/centaur.png",
+      "x": 200,
+      "y": 0
+    },
+    "cerberus": {
+      "path": "units50/cerberus.png",
+      "x": 200,
+      "y": 50
+    },
+    "chariot": {
+      "path": "units50/chariot.png",
+      "x": 200,
+      "y": 100
+    },
+    "colonize_ship": {
+      "path": "units50/colonize_ship.png",
+      "x": 50,
+      "y": 200
+    },
+    "demolition_ship": {
+      "path": "units50/demolition_ship.png",
+      "x": 250,
+      "y": 0
+    },
+    "fury": {
+      "path": "units50/fury.png",
+      "x": 0,
+      "y": 250
+    },
+    "godsent": {
+      "path": "units50/godsent.png",
+      "x": 50,
+      "y": 250
+    },
+    "griffin": {
+      "path": "units50/griffin.png",
+      "x": 100,
+      "y": 250
+    },
+    "harpy": {
+      "path": "units50/harpy.png",
+      "x": 150,
+      "y": 250
+    },
+    "hoplite": {
+      "path": "units50/hoplite.png",
+      "x": 300,
+      "y": 50
+    },
+    "ladon": {
+      "path": "units50/ladon.png",
+      "x": 300,
+      "y": 150
+    },
+    "manticore": {
+      "path": "units50/manticore.png",
+      "x": 0,
+      "y": 300
+    },
+    "medusa": {
+      "path": "units50/medusa.png",
+      "x": 100,
+      "y": 300
+    },
+    "militia": {
+      "path": "units50/militia.png",
+      "x": 250,
+      "y": 300
+    },
+    "minotaur": {
+      "path": "units50/minotaur.png",
+      "x": 300,
+      "y": 300
+    },
+    "pegasus": {
+      "path": "units50/pegasus.png",
+      "x": 350,
+      "y": 150
+    },
+    "rider": {
+      "path": "units50/rider.png",
+      "x": 50,
+      "y": 350
+    },
+    "satyr": {
+      "path": "units50/satyr.png",
+      "x": 100,
+      "y": 350
+    },
+    "sea_monster": {
+      "path": "units50/sea_monster.png",
+      "x": 150,
+      "y": 350
+    },
+    "siren": {
+      "path": "units50/siren.png",
+      "x": 200,
+      "y": 350
+    },
+    "slinger": {
+      "path": "units50/slinger.png",
+      "x": 250,
+      "y": 350
+    },
+    "small_transporter": {
+      "path": "units50/small_transporter.png",
+      "x": 300,
+      "y": 350
+    },
+    "spartoi": {
+      "path": "units50/spartoi.png",
+      "x": 350,
+      "y": 350
+    },
+    "sword": {
+      "path": "units50/sword.png",
+      "x": 400,
+      "y": 0
+    },
+    "trireme": {
+      "path": "units50/trireme.png",
+      "x": 400,
+      "y": 250
+    },
+    "unknown": {
+      "path": "units50/unknown.png",
+      "x": 400,
+      "y": 300
+    },
+    "unknown_naval": {
+      "path": "units50/unknown_naval.png",
+      "x": 0,
+      "y": 400
+    },
+    "zyklop": {
+      "path": "units50/zyklop.png",
+      "x": 300,
+      "y": 400
+    }
+  },
+  "heroes70": {
+    "achilles": {
+      "path": "heroes70/achilles.png",
+      "x": 0,
+      "y": 0
+    },
+    "agamemnon": {
+      "path": "heroes70/agamemnon.png",
+      "x": 70,
+      "y": 0
+    },
+    "ajax": {
+      "path": "heroes70/ajax.png",
+      "x": 0,
+      "y": 70
+    },
+    "alexandrios": {
+      "path": "heroes70/alexandrios.png",
+      "x": 70,
+      "y": 70
+    },
+    "andromeda": {
+      "path": "heroes70/andromeda.png",
+      "x": 140,
+      "y": 0
+    },
+    "anysia": {
+      "path": "heroes70/anysia.png",
+      "x": 140,
+      "y": 70
+    },
+    "apheledes": {
+      "path": "heroes70/apheledes.png",
+      "x": 0,
+      "y": 140
+    },
+    "argus": {
+      "path": "heroes70/argus.png",
+      "x": 140,
+      "y": 140
+    },
+    "aristotle": {
+      "path": "heroes70/aristotle.png",
+      "x": 210,
+      "y": 0
+    },
+    "atalanta": {
+      "path": "heroes70/atalanta.png",
+      "x": 210,
+      "y": 70
+    },
+    "cheiron": {
+      "path": "heroes70/cheiron.png",
+      "x": 280,
+      "y": 210
+    },
+    "christopholus": {
+      "path": "heroes70/christopholus.png",
+      "x": 0,
+      "y": 280
+    },
+    "daidalos": {
+      "path": "heroes70/daidalos.png",
+      "x": 140,
+      "y": 280
+    },
+    "deimos": {
+      "path": "heroes70/deimos.png",
+      "x": 210,
+      "y": 280
+    },
+    "democritus": {
+      "path": "heroes70/democritus.png",
+      "x": 280,
+      "y": 280
+    },
+    "deryntes": {
+      "path": "heroes70/deryntes.png",
+      "x": 350,
+      "y": 70
+    },
+    "ephialtes": {
+      "path": "heroes70/ephialtes.png",
+      "x": 350,
+      "y": 140
+    },
+    "eurybia": {
+      "path": "heroes70/eurybia.png",
+      "x": 350,
+      "y": 210
+    },
+    "ferkyon": {
+      "path": "heroes70/ferkyon.png",
+      "x": 350,
+      "y": 280
+    },
+    "hector": {
+      "path": "heroes70/hector.png",
+      "x": 280,
+      "y": 350
+    },
+    "helen": {
+      "path": "heroes70/helen.png",
+      "x": 350,
+      "y": 350
+    },
+    "hercules": {
+      "path": "heroes70/hercules.png",
+      "x": 420,
+      "y": 0
+    },
+    "iason": {
+      "path": "heroes70/iason.png",
+      "x": 420,
+      "y": 140
+    },
+    "leonidas": {
+      "path": "heroes70/leonidas.png",
+      "x": 420,
+      "y": 280
+    },
+    "lysippe": {
+      "path": "heroes70/lysippe.png",
+      "x": 420,
+      "y": 350
+    },
+    "medea": {
+      "path": "heroes70/medea.png",
+      "x": 70,
+      "y": 420
+    },
+    "melousa": {
+      "path": "heroes70/melousa.png",
+      "x": 210,
+      "y": 420
+    },
+    "mihalis": {
+      "path": "heroes70/mihalis.png",
+      "x": 280,
+      "y": 420
+    },
+    "odysseus": {
+      "path": "heroes70/odysseus.png",
+      "x": 490,
+      "y": 0
+    },
+    "orpheus": {
+      "path": "heroes70/orpheus.png",
+      "x": 490,
+      "y": 70
+    },
+    "pariphaistes": {
+      "path": "heroes70/pariphaistes.png",
+      "x": 490,
+      "y": 140
+    },
+    "pelops": {
+      "path": "heroes70/pelops.png",
+      "x": 490,
+      "y": 280
+    },
+    "perseus": {
+      "path": "heroes70/perseus.png",
+      "x": 490,
+      "y": 350
+    },
+    "philoctetes": {
+      "path": "heroes70/philoctetes.png",
+      "x": 490,
+      "y": 420
+    },
+    "rekonos": {
+      "path": "heroes70/rekonos.png",
+      "x": 0,
+      "y": 490
+    },
+    "telemachos": {
+      "path": "heroes70/telemachos.png",
+      "x": 560,
+      "y": 70
+    },
+    "terylea": {
+      "path": "heroes70/terylea.png",
+      "x": 560,
+      "y": 140
+    },
+    "themistokles": {
+      "path": "heroes70/themistokles.png",
+      "x": 560,
+      "y": 210
+    },
+    "theseus": {
+      "path": "heroes70/theseus.png",
+      "x": 560,
+      "y": 280
+    },
+    "unknown_hero": {
+      "path": "heroes70/unknown_hero.png",
+      "x": 560,
+      "y": 490
+    },
+    "urephon": {
+      "path": "heroes70/urephon.png",
+      "x": 70,
+      "y": 560
+    },
+    "vedouma": {
+      "path": "heroes70/vedouma.png",
+      "x": 140,
+      "y": 560
+    },
+    "xanthos": {
+      "path": "heroes70/xanthos.png",
+      "x": 210,
+      "y": 560
+    },
+    "ylestres": {
+      "path": "heroes70/ylestres.png",
+      "x": 280,
+      "y": 560
+    },
+    "zuretha": {
+      "path": "heroes70/zuretha.png",
+      "x": 350,
+      "y": 560
+    }
+  },
+  "units70": {
+    "archer": {
+      "path": "units70/archer.png",
+      "x": 70,
+      "y": 140
+    },
+    "attack_ship": {
+      "path": "units70/attack_ship.png",
+      "x": 210,
+      "y": 140
+    },
+    "big_transporter": {
+      "path": "units70/big_transporter.png",
+      "x": 0,
+      "y": 210
+    },
+    "bireme": {
+      "path": "units70/bireme.png",
+      "x": 70,
+      "y": 210
+    },
+    "calydonian_boar": {
+      "path": "units70/calydonian_boar.png",
+      "x": 140,
+      "y": 210
+    },
+    "catapult": {
+      "path": "units70/catapult.png",
+      "x": 210,
+      "y": 210
+    },
+    "centaur": {
+      "path": "units70/centaur.png",
+      "x": 280,
+      "y": 0
+    },
+    "cerberus": {
+      "path": "units70/cerberus.png",
+      "x": 280,
+      "y": 70
+    },
+    "chariot": {
+      "path": "units70/chariot.png",
+      "x": 280,
+      "y": 140
+    },
+    "colonize_ship": {
+      "path": "units70/colonize_ship.png",
+      "x": 70,
+      "y": 280
+    },
+    "demolition_ship": {
+      "path": "units70/demolition_ship.png",
+      "x": 350,
+      "y": 0
+    },
+    "fury": {
+      "path": "units70/fury.png",
+      "x": 0,
+      "y": 350
+    },
+    "godsent": {
+      "path": "units70/godsent.png",
+      "x": 70,
+      "y": 350
+    },
+    "griffin": {
+      "path": "units70/griffin.png",
+      "x": 140,
+      "y": 350
+    },
+    "harpy": {
+      "path": "units70/harpy.png",
+      "x": 210,
+      "y": 350
+    },
+    "hoplite": {
+      "path": "units70/hoplite.png",
+      "x": 420,
+      "y": 70
+    },
+    "ladon": {
+      "path": "units70/ladon.png",
+      "x": 420,
+      "y": 210
+    },
+    "manticore": {
+      "path": "units70/manticore.png",
+      "x": 0,
+      "y": 420
+    },
+    "medusa": {
+      "path": "units70/medusa.png",
+      "x": 140,
+      "y": 420
+    },
+    "militia": {
+      "path": "units70/militia.png",
+      "x": 350,
+      "y": 420
+    },
+    "minotaur": {
+      "path": "units70/minotaur.png",
+      "x": 420,
+      "y": 420
+    },
+    "pegasus": {
+      "path": "units70/pegasus.png",
+      "x": 490,
+      "y": 210
+    },
+    "rider": {
+      "path": "units70/rider.png",
+      "x": 70,
+      "y": 490
+    },
+    "satyr": {
+      "path": "units70/satyr.png",
+      "x": 140,
+      "y": 490
+    },
+    "sea_monster": {
+      "path": "units70/sea_monster.png",
+      "x": 210,
+      "y": 490
+    },
+    "siren": {
+      "path": "units70/siren.png",
+      "x": 280,
+      "y": 490
+    },
+    "slinger": {
+      "path": "units70/slinger.png",
+      "x": 350,
+      "y": 490
+    },
+    "small_transporter": {
+      "path": "units70/small_transporter.png",
+      "x": 420,
+      "y": 490
+    },
+    "spartoi": {
+      "path": "units70/spartoi.png",
+      "x": 490,
+      "y": 490
+    },
+    "sword": {
+      "path": "units70/sword.png",
+      "x": 560,
+      "y": 0
+    },
+    "trireme": {
+      "path": "units70/trireme.png",
+      "x": 560,
+      "y": 350
+    },
+    "unknown": {
+      "path": "units70/unknown.png",
+      "x": 560,
+      "y": 420
+    },
+    "unknown_naval": {
+      "path": "units70/unknown_naval.png",
+      "x": 0,
+      "y": 560
+    },
+    "zyklop": {
+      "path": "units70/zyklop.png",
+      "x": 420,
+      "y": 560
     }
   }
 }
